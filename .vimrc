@@ -35,6 +35,12 @@ let mapleader=","	"Set Leder-Key to ,
 nnoremap <Leader>w :w<CR>	"Save file with ,w
 nnoremap <Leader>x :x<CR>	"Save and exit file with ,x
 vnoremap <Leader>y "+y<CR>  "Copy to Systemclipboard in visual mode
+nnoremap <Leader>dd :Lexplore %:p:h<CR>
+
+"Netrw
+let g:netrw_keepdir = 0
+let g:netrw_winsize = 30
+let g:netrw_localcopydircmd = 'cp -r'
 
 " Persistent Undo/Redo
 if has("persistent_undo")
